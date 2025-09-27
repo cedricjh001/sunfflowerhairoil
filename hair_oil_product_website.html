@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Silk & Sage — Nourishing Hair Oil</title>
+  <meta name="description" content="Silk & Sage Nourishing Hair Oil — lightweight, restorative, and natural. Strengthen, add shine, reduce frizz. Free shipping over $50." />
+  <link rel="icon" href="/favicon.ico" />
+  <meta name="theme-color" content="#f8faf6" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Silk & Sage — Nourishing Hair Oil" />
+  <meta property="og:description" content="Lightweight natural hair oil for shine, strength, and frizz control." />
+  <meta property="og:image" content="/images/hero.jpg" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#fbfbfa; --muted:#6b7280; --accent:#7c3aed; --accent-2:#06b6d4; --card:#ffffff; --radius:14px; --max:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#fbfbfb 0%,#f7f9f8 100%);color:#111827;line-height:1.45}
+    .container{max-width:var(--max);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:28px 0}
+    .badge{display:inline-block;background:#e9f6f6;color:#065f66;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+    h1{font-size:34px;margin:16px 0 12px}
+    p.lead{color:var(--muted);font-size:17px;margin:0 0 18px}
+    .cta-row{display:flex;gap:12px}
+    .btn{background:var(--accent);color:white;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent);}
+    .price{font-size:22px;font-weight:800;margin-top:8px}
+    .product-card{background:var(--card);border-radius:18px;padding:18px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    .product-image{width:100%;height:340px;border-radius:12px;background-size:cover;background-position:center}
+    .features{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .icon{width:44px;height:44;border-radius:10px;background:#f1f5f9;display:flex;align-items:center;justify-content:center;font-weight:700}
+    section{padding:36px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    blockquote{background:#fff;border-left:4px solid #e6f7ff;padding:18px;border-radius:12px;color:#0f172a}
+    footer{padding:28px 0;border-top:1px solid #eef2f7;margin-top:28px}
+    .flex{display:flex;align-items:center}
+    .muted{color:var(--muted)}
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .product-image{height:260px}
+      .grid-3,.testimonials{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">S&amp;S</div>
+        <div>
+          <div style="font-weight:800">Silk &amp; Sage</div>
+          <div class="muted" style="font-size:13px">Nourish. Shine. Repeat.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#how">How to Use</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="badge">Best Seller</div>
+          <h1>Lightweight Nourishing Hair Oil — For stronger, shinier hair</h1>
+          <p class="lead">A blend of cold-pressed argan, jojoba, and marula oils + rosemary and vitamin E to restore moisture, reduce breakage, and tame frizz without weighing hair down.</p>
+          <div class="cta-row">
+            <button class="btn" onclick="openBuy()">Buy Now — $29</button>
+            <button class="btn alt" onclick="scrollToId('how')">How to Use</button>
+          </div>
+          <div class="features">
+            <div class="feature"><div class="icon">🌿</div><div><strong>Natural</strong><div class="muted">No silicones. No sulfates. Paraben free.</div></div></div>
+            <div class="feature"><div class="icon">⚖️</div><div><strong>Lightweight</strong><div class="muted">Fast-absorbing, won't feel greasy.</div></div></div>
+            <div class="feature"><div class="icon">🚚</div><div><strong>Free shipping</strong><div class="muted">On orders over $50 (US).</div></div></div>
+          </div>
+        </div>
+
+        <aside class="product-card">
+          <div class="product-image" id="prodImg" style="background-image:url('/images/bottle.jpg')" aria-hidden="true"></div>
+          <h3 style="margin:12px 0 6px">Silk &amp; Sage — 50ml</h3>
+          <div class="muted">Intense shine • Heat protection • Scalp-friendly</div>
+          <div class="price">$29 — <span class="muted" style="font-weight:600">Only 1 left in stock</span></div>
+          <div style="margin-top:14px;display:flex;gap:8px">
+            <button class="btn" onclick="openBuy()">Add to Cart</button>
+            <button class="btn alt" onclick="addToWishlist()">♡ Wishlist</button>
+          </div>
+        </aside>
+      </section>
+
+      <section id="products">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h2>Our Products</h2>
+          <div class="muted">Hand-crafted blends for every hair type</div>
+        </div>
+
+        <div class="grid-3" style="margin-top:18px">
+          <div class="product-card">
+            <div style="height:160px;background-image:url('/images/bottle-1.jpg');background-size:cover;border-radius:10px"></div>
+            <h4 style="margin:12px 0 6px">Nourish (50ml)</h4>
+            <div class="muted">Daily shine &amp; split-end care</div>
+            <div style="margin-top:8px;font-weight:700">$29</div>
+            <div style="margin-top:10px"><button class="btn" onclick="openBuy('Nourish',29)">Buy</button></div>
+          </div>
+
+          <div class="product-card">
+            <div style="height:160px;background-image:url('/images/bottle-2.jpg');background-size:cover;border-radius:10px"></div>
+            <h4 style="margin:12px 0 6px">Strength (50ml)</h4>
+            <div class="muted">For thinning or brittle hair</div>
+            <div style="margin-top:8px;font-weight:700">$32</div>
+            <div style="margin-top:10px"><button class="btn" onclick="openBuy('Strength',32)">Buy</button></div>
+          </div>
+
+          <div class="product-card">
+            <div style="height:160px;background-image:url('/images/bottle-3.jpg');background-size:cover;border-radius:10px"></div>
+            <h4 style="margin:12px 0 6px">Overnight Repair (30ml)</h4>
+            <div class="muted">Overnight treatment for deep repair</div>
+            <div style="margin-top:8px;font-weight:700">$24</div>
+            <div style="margin-top:10px"><button class="btn" onclick="openBuy('Repair',24)">Buy</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how">
+        <h2>How to Use</h2>
+        <div style="display:flex;gap:18px;margin-top:14px;flex-wrap:wrap">
+          <div style="flex:1;min-width:240px" class="product-card">
+            <h4>Daily Styling</h4>
+            <ol>
+              <li>Rub 2–3 drops between palms.</li>
+              <li>Apply mid-lengths to ends on damp or dry hair.</li>
+              <li>Style as usual — adds shine and reduces frizz.</li>
+            </ol>
+          </div>
+
+          <div style="flex:1;min-width:240px" class="product-card">
+            <h4>Overnight Treatment</h4>
+            <ol>
+              <li>Warm 4–6 drops, massage into dry ends and scalp gently.</li>
+              <li>Wrap hair and sleep; shampoo in the morning.</li>
+            </ol>
+          </div>
+
+          <div style="flex:1;min-width:240px" class="product-card">
+            <h4>Heat Protection</h4>
+            <p class="muted">Apply 2 drops before blow-drying or heat styling to help shield hair from thermal damage.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="ingredients">
+        <h2>Key Ingredients</h2>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px">
+          <div class="product-card" style="flex:1;min-width:220px">
+            <strong>Argan Oil</strong>
+            <p class="muted">Rich in vitamin E to hydrate and add flexible shine.</p>
+          </div>
+          <div class="product-card" style="flex:1;min-width:220px">
+            <strong>Jojoba Oil</strong>
+            <p class="muted">Mimics the scalp's natural oils for lightweight moisture.</p>
+          </div>
+          <div class="product-card" style="flex:1;min-width:220px">
+            <strong>Marula Oil</strong>
+            <p class="muted">A powerful antioxidant that softens and smooths hair cuticle.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews">
+        <h2>What Customers Say</h2>
+        <div class="testimonials" style="margin-top:18px">
+          <blockquote>
+            <strong>"Life-changing for my frizz"</strong>
+            <p class="muted">— Maya R. — "2 drops and my hair is sleek all day. Smells divine."</p>
+          </blockquote>
+          <blockquote>
+            <strong>"Instant shine"</strong>
+            <p class="muted">— Nana L. — "Color-treated hair looks nourished, not greasy."</p>
+          </blockquote>
+          <blockquote>
+            <strong>"Soft and light"</strong>
+            <p class="muted">— Tina K. — "Great for thin hair — no weighed-down feeling."</p>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>FAQ</h2>
+        <div style="display:grid;gap:12px;margin-top:12px">
+          <div class="product-card">
+            <strong>Is this safe for color-treated hair?</strong>
+            <p class="muted">Yes — our formula protects and won’t strip color.</p>
+          </div>
+          <div class="product-card">
+            <strong>Will it make my roots greasy?</strong>
+            <p class="muted">Use sparingly; apply to mid-lengths and ends for best results.</p>
+          </div>
+          <div class="product-card">
+            <strong>Do you test on animals?</strong>
+            <p class="muted">Never. Cruelty-free &amp; vegan-friendly ingredients where possible.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <div style="font-weight:800">Silk &amp; Sage</div>
+          <div class="muted">© 2025 Silk &amp; Sage LLC — All rights reserved</div>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <a class="muted" href="#">Privacy</a>
+          <a class="muted" href="#">Terms</a>
+          <a class="muted" href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Buy modal + small cart logic -->
+  <div id="buyModal" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,0.5);align-items:center;justify-content:center;padding:20px">
+    <div style="width:460px;max-width:96%;background:white;border-radius:12px;padding:18px;box-shadow:0 10px 40px rgba(2,6,23,0.3)">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 id="modalTitle">Buy</h3>
+        <button onclick="closeBuy()" style="border:0;background:transparent;font-size:20px">✕</button>
+      </div>
+      <div style="margin-top:8px" id="modalBody">
+        <p class="muted">Select quantity and complete checkout.</p>
+        <div style="display:flex;gap:8px;align-items:center;margin-top:12px">
+          <label>Qty</label>
+          <input id="qty" type="number" value="1" min="1" style="width:60px;padding:8px;border-radius:8px;border:1px solid #e5e7eb" />
+          <div id="modalPrice" style="font-weight:800;margin-left:auto">$29</div>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <button class="btn" onclick="checkout()">Checkout</button>
+          <button class="btn alt" onclick="closeBuy()">Continue shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let skuPrice = 29;
+    function openBuy(name,price){
+      if(name) document.getElementById('modalTitle').innerText = name + ' — Buy';
+      skuPrice = price || 29;
+      document.getElementById('modalPrice').innerText = '$' + skuPrice;
+      document.getElementById('qty').value = 1;
+      document.getElementById('buyModal').style.display = 'flex';
+    }
+    function closeBuy(){document.getElementById('buyModal').style.display='none'}
+    function checkout(){
+      const qty = Number(document.getElementById('qty').value||1);
+      const total = qty * skuPrice;
+      alert('Checkout — Total: $' + total + '\n\n(This is a demo. Integrate with your payment processor to accept orders.)');
+      closeBuy();
+    }
+    function addToWishlist(){alert('Added to wishlist (demo)')}
+    function scrollToId(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+  </script>
+
+</body>
+</html>
